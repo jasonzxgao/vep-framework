@@ -2,7 +2,9 @@
 
 ## Research milestone / 研发进展
 
-Completed an experimental cross-platform chart-indicator research milestone for VEP's evidence and timing layer.
+Completed an experimental cross-platform chart-indicator research milestone for VEP's evidence and timing layer, informed by recent market movements, historical market observations and publicly available technical-analysis materials.
+
+本次更新结合近期市场行情、历史行情观察及公开技术分析资料，对 VEP 的辅助分析与择时工具进行研究、测试和改进。
 
 - Reviewed public technical-analysis references and compared candidate approaches against historical chart examples.
 - Separated price-structure analysis, relative momentum assessment, and longer-horizon market-state evaluation.
